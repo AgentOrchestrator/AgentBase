@@ -13,10 +13,12 @@ packages/shared/       # Shared types and readers
 
 ```bash
 npm install                 # Install dependencies
-npm run dev                 # Run desktop app
+npm run dev                 # Build packages/shared, then run desktop app
 npm run dev:mcp             # Run with MCP server (E2E automation)
 npm run build               # Build all
 ```
+
+After editing `packages/shared` (imported as `@agent-orchestrator/shared`), restart `npm run dev` to pick up the changes.
 
 ## Data Flow
 
