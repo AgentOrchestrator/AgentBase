@@ -61,7 +61,6 @@ Choose your preferred installation method:
 git clone https://github.com/AgentOrchestrator/agentbase.git
 cd agentbase
 npm install
-cp .env.example .env  # Configure your environment
 npm run dev
 ```
 
@@ -76,8 +75,8 @@ npm run dev
 | Command | Description |
 |---------|-------------|
 | `npm install` | Install all dependencies for the monorepo |
-| `npm run dev` | Start the desktop app in development mode with hot reload |
-| `npm run dev:desktop` | Start only the desktop app in development mode |
+| `npm run dev` | Build `packages/shared`, then start the desktop app in development mode with hot reload |
+| `npm run dev:mcp` | Same as `dev`, plus the MCP server for E2E automation (its URL is printed on startup) |
 | `npm run build` | Build all apps for production |
 | `npm run start` | Start all services in production mode (requires build first) |
 

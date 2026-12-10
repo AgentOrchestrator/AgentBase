@@ -19,8 +19,7 @@ git remote add upstream https://github.com/AgentOrchestrator/AgentBase.git
 
 ```bash
 npm install
-cp .env.local.example .env  # Use local SQLite for development
-npm run dev                 # Start daemon + desktop app
+npm run dev                 # Build shared package, then start desktop app
 ```
 
 ### 3. Make Changes
@@ -84,14 +83,14 @@ We use [Conventional Commits](https://www.conventionalcommits.org/):
 
 ```bash
 feat(desktop): add new feature
-fix(daemon): resolve bug
+fix(desktop): resolve bug
 docs: update guide
 refactor(shared): improve code
 ```
 
 **Types:** `feat`, `fix`, `docs`, `style`, `refactor`, `perf`, `test`, `build`, `ci`, `chore`
 
-**Scopes:** `daemon`, `desktop`, `shared`, `deps`
+**Scopes:** `desktop`, `shared`, `deps`
 
 ## Branch Naming
 
